@@ -1,0 +1,8 @@
+server:
+  port: 9080
+
+order:
+  orderServiceUrl: "http://localhost:9081"
+  kitchenServiceUrl: "http://localhost:8082"
+  deliveryServiceUrl: "http://localhost:8083"
+  accountingServiceUrl: "http://localhost:8084"
